@@ -778,7 +778,7 @@ After changing logic, i found is no consistency between "when cpu_share for stri
 # 6. Resources to help you understand
 ---------------------
 Abstract logic diagram inside the for loop of the function scheduler.                        
-<img src="/uploads/7c6491002513a3c63e78ae5e86c0f43d/Untitled_Diagram.drawio.png" >
+![image](https://user-images.githubusercontent.com/96645965/216070813-3164fa0c-09b2-4620-8d1f-ef75f2890728.png)
 
 
 
